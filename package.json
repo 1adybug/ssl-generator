@@ -1,0 +1,49 @@
+{
+    "name": "ssl-generator",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "rsbuild build",
+        "dev": "rsbuild dev --open",
+        "preview": "rsbuild preview",
+        "format": "prettier --write .",
+        "fg": "npm run format && git add . && git commit -m \"✨feature: format\"",
+        "prepare": "husky",
+        "lint": "eslint ."
+    },
+    "dependencies": {
+        "@ant-design/cssinjs": "^2.1.2",
+        "@ant-design/icons": "^6.1.0",
+        "@tabler/icons-react": "^3.40.0",
+        "antd": "^6.3.4",
+        "react": "^19.2.4",
+        "react-dom": "^19.2.4",
+        "soda-antd": "^1.0.26",
+        "soda-hooks": "^6.16.23",
+        "source-han-sans-sc-vf": "^0.0.1"
+    },
+    "devDependencies": {
+        "@1adybug/eslint": "^0.0.10",
+        "@1adybug/prettier": "^0.0.27",
+        "@rsbuild/core": "^1.7.3",
+        "@rsbuild/plugin-babel": "^1.1.2",
+        "@rsbuild/plugin-react": "^1.4.6",
+        "@rsbuild/plugin-svgr": "^1.3.1",
+        "@types/node": "^24.12.0",
+        "@types/react": "^19.2.14",
+        "@types/react-dom": "^19.2.3",
+        "autoprefixer": "^10.4.27",
+        "babel-plugin-react-compiler": "^1.0.0",
+        "eslint": "^9.39.4",
+        "husky": "^9.1.7",
+        "lint-staged": "^16.4.0",
+        "postcss": "^8.5.8",
+        "prettier": "^3.8.1",
+        "tailwindcss": "^3.4.19",
+        "typescript": "^5.9.3"
+    },
+    "lint-staged": {
+        "**/*": "prettier --write --ignore-unknown"
+    }
+}
