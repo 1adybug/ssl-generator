@@ -1,0 +1,34 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1" />
+      <stop offset="1" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="shine" x1="18" y1="12" x2="42" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#bg)" />
+  <path
+    d="M32 14L44 18.5V28.5C44 37.8 38.25 45.1 32 49.5C25.75 45.1 20 37.8 20 28.5V18.5L32 14Z"
+    fill="#F8FAFC"
+  />
+  <path
+    d="M32 16.75L41.5 20.3V28.25C41.5 35.95 36.88 42.14 32 45.72C27.12 42.14 22.5 35.95 22.5 28.25V20.3L32 16.75Z"
+    fill="url(#shine)"
+  />
+  <path
+    d="M26.75 31.75L30.25 35.25L37.75 27.75"
+    stroke="#4F46E5"
+    stroke-width="3.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="47.5" cy="19.5" r="5.5" fill="#F59E0B" />
+  <path
+    d="M47.5 16.8L48.22 18.45L49.95 18.6L48.64 19.77L49.03 21.45L47.5 20.53L45.97 21.45L46.36 19.77L45.05 18.6L46.78 18.45L47.5 16.8Z"
+    fill="#FFF7ED"
+  />
+</svg>

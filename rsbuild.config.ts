@@ -10,10 +10,11 @@ export default defineConfig({
         },
     },
     html: {
-        title: "格数科技",
+        title: "自签 HTTPS 证书生成器",
         meta: {
-            description: "powered by geshu",
+            description: "纯前端本地生成自签 HTTPS 证书，支持 RSA 密钥与 SAN 域名/IP 配置。",
         },
+        favicon: "./public/favicon.svg",
         mountId: "root",
     },
     plugins: [
