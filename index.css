@@ -13,6 +13,12 @@ body,
     height: 100%;
 }
 
+body {
+    margin: 0;
+    color: #0f172a;
+    background: #f8fafc;
+}
+
 :root {
     font-family: "Source Han Sans SC VF", sans-serif;
 }
@@ -44,4 +50,19 @@ button:disabled {
 
 .ant-btn-icon {
     display: flex;
+}
+
+.certificate-form .ant-form-item {
+    margin-bottom: 12px;
+}
+
+.certificate-form .ant-form-item-explain,
+.certificate-form .ant-form-item-extra {
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.field-help-tooltip .ant-tooltip-inner {
+    font-size: 12px;
+    line-height: 1.55;
 }
